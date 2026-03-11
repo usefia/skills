@@ -23,7 +23,7 @@
     },
     {
       "name": "example-skills",
-      "description": "Collection of example skills demonstrating various capabilities including skill creation, MCP building, visual design, algorithmic art, internal communications, web testing, artifact building, Slack GIFs, and theme styling",
+      "description": "Collection of example skills demonstrating various capabilities including skill creation, MCP building, visual design, algorithmic art, internal communications, web testing, artifact building, Slack GIFs, theme styling, and team connection experiences",
       "source": "./",
       "strict": false,
       "skills": [
@@ -32,6 +32,7 @@
         "./skills/canvas-design",
         "./skills/doc-coauthoring",
         "./skills/frontend-design",
+        "./skills/happy-connect",
         "./skills/internal-comms",
         "./skills/mcp-builder",
         "./skills/skill-creator",
